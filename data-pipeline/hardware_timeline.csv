@@ -1,0 +1,33 @@
+id,name,class,vendor,release,hashrate_ths,watts,price_usd,j_per_th,hash_src,watts_src,price_src,notes
+cpu_c2d_e8400,Core 2 Duo E8400,CPU,Intel,2008-01,4e-06,65,183,1.625e+07,E,K,K,~2009 satoshi-era single machine
+cpu_i7_920,Core i7-920,CPU,Intel,2008-11,1.7e-05,130,284,7.647e+06,E,K,K,
+gpu_hd5850,Radeon HD 5850,GPU,AMD,2009-09,0.000245,155,259,6.327e+05,W,W,K,wiki: 241-252 MH/s at 151-160 W stock
+gpu_hd5870,Radeon HD 5870,GPU,AMD,2009-09,0.00035,188,379,5.371e+05,E,K,K,AMD VLIW beat NVIDIA at SHA-256
+gpu_hd5970,Radeon HD 5970,GPU,AMD,2009-11,0.00065,294,599,4.523e+05,E,K,K,dual GPU
+cpu_i7_2600k,Core i7-2600K,CPU,Intel,2011-01,3.5e-05,95,317,2.714e+06,E,K,K,
+gpu_hd6990,Radeon HD 6990,GPU,AMD,2011-03,0.00075,375,699,5e+05,E,K,K,dual GPU
+fpga_x6500,X6500 FPGA Miner,FPGA,ngzhang,2011-07,0.0004,17.2,550,4.3e+04,W,W,W,
+gpu_hd7970,Radeon HD 7970,GPU,AMD,2012-01,0.00065,250,549,3.846e+05,E,K,K,last big GPU era card
+fpga_modminer_quad,ModMiner Quad,FPGA,BitMine/Mod,2012-01,0.0008,40,1069,5e+04,W,W,W,
+fpga_icarus,Icarus,FPGA,Lancelot/Rockminer,2012-02,0.00038,19.2,569,5.053e+04,W,W,W,
+asic_blockerupter,Block Erupter USB,ASIC,ASICMiner,2013-01,0.000335,2.5,30,7463,K,K,E,"USB stick, first cheap ASIC"
+asic_avalon1,Avalon Batch 1,ASIC,Avalon,2013-01,0.0663,620,1299,9351,W,W,W,first ASIC to ship; preorder delays
+asic_bfl_single_sc,BFL Single SC,ASIC,Butterfly Labs,2013-03,0.06,240,1299,4000,W,W,W,delivery delayed ~a year in reality
+asic_antminer_s1,Antminer S1,ASIC,Bitmain,2013-11,0.18,360,299,2000,W,W,W,
+asic_antminer_s3,Antminer S3,ASIC,Bitmain,2014-07,0.441,340,382,771,W,W,W,
+asic_antminer_s5,Antminer S5,ASIC,Bitmain,2014-12,1.155,590,370,510.8,W,W,W,
+asic_antminer_s7,Antminer S7,ASIC,Bitmain,2015-09,4.86,1210,1823,249,W,W,W,wiki price is a later street price; launch was ~$500
+asic_antminer_s9,Antminer S9,ASIC,Bitmain,2016-06,14,1375,2400,98.21,W,W,W,dominant for ~4 years; launch spec was 13.5 TH/1323 W
+asic_antminer_s15,Antminer S15,ASIC,Bitmain,2018-10,28,1596,1500,57,K,K,E,
+asic_antminer_s17pro,Antminer S17 Pro,ASIC,Bitmain,2019-04,53,2094,2200,39.51,K,K,E,
+asic_antminer_s19,Antminer S19,ASIC,Bitmain,2020-05,95,3250,2500,34.21,K,K,E,
+asic_antminer_s19pro,Antminer S19 Pro,ASIC,Bitmain,2020-06,110,3250,3000,29.55,K,K,E,29.5 J/TH confirmed by doc
+asic_m30s_pp,Whatsminer M30S++,ASIC,MicroBT,2020-09,112,3472,3500,31,K,K,E,
+asic_antminer_s19xp,Antminer S19 XP,ASIC,Bitmain,2022-02,140,3010,3500,21.5,K,K,E,
+cpu_modern_r9,Ryzen 9 (modern CPU),CPU,AMD,2022-09,0.00015,170,550,1.133e+06,D,E,E,display only
+gpu_rtx4090,RTX 4090 (hashcat-class),GPU,NVIDIA,2022-10,0.022,450,1599,2.045e+04,D,D,K,"display only, never profitable"
+asic_antminer_s21,Antminer S21,ASIC,Bitmain,2023-12,200,3500,3300,17.5,K,K,E,
+asic_bitaxe_gamma,Bitaxe-class solo miner,ASIC,open source,2024-01,1.2,17,150,14.17,D,D,K,lottery miner; doc quotes ~1.2 TH/s 17 W
+asic_antminer_s21xp,Antminer S21 XP,ASIC,Bitmain,2024-10,270,3645,4250,13.5,D,D,D,"price = Dec 2026 street, launch higher"
+asic_antminer_s21xp_hydro,Antminer S21 XP Hydro,ASIC,Bitmain,2024-12,473,5676,7100,12,D,D,E,price ~$15/TH per doc
+asic_antminer_s23_hydro,Antminer S23 Hydro,ASIC,Bitmain,2026-03,563,5350,13000,9.503,D,D,D,release month estimated

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hashrate · a Bitcoin mining tycoon </title>
+<meta name="claude:search" content="A realistic Bitcoin mining tycoon prototype. You start in 2009 with $2,000 and a garage, order PC parts, build a mining rig, and watch blocks arrive at real historic difficulty and prices. Dark industrial control-room look with a walkable isometric low-poly garage with a day and night cycle, a character who walks to the shop laptop, workbench, breaker panel and mining rig. Similar to a business sim or idle tycoon game.">
+<style>/*CSS*/</style></head>
+<body>
+<canvas id="world"></canvas>
+<div id="zoneBanner"></div><div id="blockNote"></div><div id="saveNote"></div><div id="arrBar" style="display:none"><span>ARRANGE: click an item, then click an empty spot on the floor (green = fits). Arrow keys nudge. Esc to deselect.</span><button class="btn" id="arrReset">Reset all</button><button class="btn go" id="arrDone">Done</button></div><div id="perf" style="display:none"></div><div id="courierHud" style="display:none"></div><canvas id="minimap" width="312" height="216"></canvas>
+<div id="hud">
+  <div class="hrow">
+    <div class="brand">Hashrate</div>
+    <div class="lcd"><small>Date</small><span id="hDate">-</span></div>
+    <div style="display:flex;gap:3px">
+      <button class="btn" data-sp="0" title="Space">❚❚</button><button class="btn" data-sp="1" title="1">1x</button><button class="btn" data-sp="10" title="2">10x</button><button class="btn" data-sp="100" title="3">100x</button>
+    </div>
+    <div class="lcd" id="hCashW"><small>Cash</small><span id="hCash">-</span></div>
+    <div class="lcd"><small>Wallet</small><span id="hBtc">-</span></div>
+    <div class="lcd"><small>BTC price</small><span id="hPrice">-</span></div>
+    <div class="lcd" id="hBval" title="Your BTC wallet at the current price"><small>BTC value</small><span>-</span></div>
+    <div class="lcd" id="hWorth" title="Cash + BTC (wallet and staked) at market + parts in the stash (at half price)"><small>Net worth</small><span>-</span></div>
+    <div class="lcd" id="hCandW" title="BTC price, hourly candles"><small id="hCandT" style="cursor:pointer;text-decoration:underline dotted" title="Click to switch hourly / daily">BTC 1H</small><canvas id="hCand" width="150" height="26"></canvas></div>
+    <div class="spacer"></div>
+    <div id="nav"><button class="btn" id="arrBtn" title="G">Arrange</button><button class="btn" data-w="decor">Decorate</button><button class="btn" data-w="log">Log</button><button class="btn" data-w="test" title="F2">Test</button><button class="btn" id="tipsBtn" title="Step-by-step guide">Tips</button></div>
+  </div>
+  <div class="hrow">
+    <div class="lcd" id="hStat"><small>Rig</small><span>-</span></div>
+    <div class="lcd" id="hBlockW" title="Progress toward the next block (solo: cumulative odds; pool: share of payout)"><small>Next block</small><canvas id="hBlock" width="120" height="26"></canvas></div>
+    <div class="lcd" id="hSolar" style="display:none" title="Money saved on the power bill by solar, and what the field makes right now"><small>Solar saved</small><span>-</span></div>
+    <div class="lcd" id="hShare" title="Your share of the whole network hashrate and expected blocks per day (solo)"><small>Net share</small><span>-</span></div>
+    <div class="lcd" id="hStake" title="BTC locked in staking, with interest earned so far"><small>Staked</small><span>-</span></div>
+  </div>
+</div>
+<div id="mission"></div><div id="hl"></div><div id="hl2"></div>
+<div id="dock"><div class="hz"></div><header><h2 id="dockTitle"></h2><button class="btn" id="dockClose">Close</button></header><div class="body" id="dockBody"></div></div>
+<div id="ticker"></div><div id="prompt"></div><div id="helpbar">WASD / arrows walk · E use · click to walk · wheel zoom · Space pause · 1/2/3 speed · F2 test controls</div>
+<div id="toasts"></div>
+<div id="mg"><div class="mgbox" id="mgBox"></div></div>
+<div id="modal"><div class="box" id="modalBox"></div></div>
+<script>/*DATA*/</script>
+<script>/*SIM*/</script>
+<script>/*COSM*/</script>
+<script>/*CITY*/</script>
+<script>/*WORLD*/</script>
+<script>/*UI*/</script>
+</body></html>
